@@ -389,3 +389,13 @@ snapshot_utc,ticker,matchup,selection,yes_ask,model_probability,assumed_fee,esti
 2026-12-08 04:19:02 UTC,KXNBAGAME-26DEC10TORMIL-MIL,Toronto vs Milwaukee,Milwaukee wins,0.36,0.509,0.02,0.129,2026-12-10,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-08 04:19:02 UTC,KXNBAGAME-26DEC10OKCPHX-PHX,Oklahoma City vs Phoenix,Phoenix wins,0.41,0.551,0.02,0.121,2026-12-10,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-08 04:19:02 UTC,KXNBAGAME-26DEC10INDWAS-WAS,Indiana vs Washington,Washington wins,0.41,0.541,0.02,0.111,2026-12-10,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC08SASMEM-MEM,San Antonio vs Memphis,Memphis wins,0.22,0.536,0.02,0.296,2026-12-08,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC13BOSBKN-BKN,Boston vs Brooklyn,Brooklyn wins,0.23,0.467,0.02,0.217,2026-12-13,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC10TORMIL-MIL,Toronto vs Milwaukee,Milwaukee wins,0.31,0.509,0.02,0.179,2026-12-10,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC10HOULAC-LAC,Houston vs Los Angeles C,Los Angeles C wins,0.23,0.42,0.02,0.17,2026-12-10,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC13LACSAS-LAC,Los Angeles C vs San Antonio,Los Angeles C wins,0.17,0.351,0.02,0.161,2026-12-13,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC13HOUCHI-CHI,Houston vs Chicago,Chicago wins,0.27,0.449,0.02,0.159,2026-12-13,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC10MINSAC-SAC,Minnesota vs Sacramento,Sacramento wins,0.2,0.375,0.02,0.155,2026-12-10,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC10INDWAS-WAS,Indiana vs Washington,Washington wins,0.37,0.541,0.02,0.151,2026-12-10,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC10NYKCHA-CHA,New York vs Charlotte,Charlotte wins,0.31,0.479,0.02,0.149,2026-12-10,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-09 01:17:19 UTC,KXNBAGAME-26DEC10CHIORL-CHI,Chicago vs Orlando,Chicago wins,0.27,0.402,0.02,0.112,2026-12-10,PENDING,,,Game outcome pending; Kalshi settlement not checked
