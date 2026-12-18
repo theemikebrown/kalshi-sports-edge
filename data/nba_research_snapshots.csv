@@ -473,7 +473,7 @@ snapshot_utc,ticker,matchup,selection,yes_ask,model_probability,assumed_fee,esti
 2026-12-16 22:36:59 UTC,KXNBAGAME-26DEC16SASTOR-SAS,San Antonio vs Toronto,San Antonio wins,0.4,0.561,0.02,0.141,2026-12-16,WIN,SAS,0.5800,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC18NYKWAS-WAS,New York vs Washington,Washington wins,0.29,0.488,0.02,0.178,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC18CHISAS-CHI,Chicago vs San Antonio,Chicago wins,0.18,0.364,0.02,0.164,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
-2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC17DALPHI-DAL,Dallas vs Philadelphia,Dallas wins,0.26,0.438,0.02,0.158,2026-12-17,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC17DALPHI-DAL,Dallas vs Philadelphia,Dallas wins,0.26,0.438,0.02,0.158,2026-12-17,LOSS,PHI,-0.2800,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC20OKCATL-ATL,Oklahoma City vs Atlanta,Atlanta wins,0.43,0.604,0.02,0.154,2026-12-20,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC18PHXMIL-MIL,Phoenix vs Milwaukee,Milwaukee wins,0.32,0.484,0.02,0.144,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC20SASNOP-NOP,San Antonio vs New Orleans,New Orleans wins,0.26,0.408,0.02,0.128,2026-12-20,PENDING,,,Game outcome pending; Kalshi settlement not checked
@@ -481,3 +481,13 @@ snapshot_utc,ticker,matchup,selection,yes_ask,model_probability,assumed_fee,esti
 2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC18HOUMEM-MEM,Houston vs Memphis,Memphis wins,0.42,0.551,0.02,0.111,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC18SACNOP-SAC,Sacramento vs New Orleans,Sacramento wins,0.27,0.39,0.02,0.1,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-17 19:42:13 UTC,KXNBAGAME-26DEC20UTACLE-UTA,Utah vs Cleveland,Utah wins,0.32,0.435,0.02,0.095,2026-12-20,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC18HOUMEM-MEM,Houston vs Memphis,Memphis wins,0.35,0.551,0.02,0.181,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC18CHISAS-CHI,Chicago vs San Antonio,Chicago wins,0.18,0.364,0.02,0.164,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC20OKCATL-ATL,Oklahoma City vs Atlanta,Atlanta wins,0.43,0.613,0.02,0.163,2026-12-20,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC18NYKWAS-WAS,New York vs Washington,Washington wins,0.31,0.489,0.02,0.159,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC20SASNOP-NOP,San Antonio vs New Orleans,New Orleans wins,0.23,0.408,0.02,0.158,2026-12-20,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC18PHXMIL-MIL,Phoenix vs Milwaukee,Milwaukee wins,0.32,0.484,0.02,0.144,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC18UTABOS-UTA,Utah vs Boston,Utah wins,0.17,0.326,0.02,0.136,2026-12-18,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC20GSWMIL-MIL,Golden State vs Milwaukee,Milwaukee wins,0.3,0.441,0.02,0.121,2026-12-20,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC21DENLAC-LAC,Denver vs Los Angeles C,Los Angeles C wins,0.32,0.448,0.02,0.108,2026-12-21,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-18 19:43:28 UTC,KXNBAGAME-26DEC20UTACLE-UTA,Utah vs Cleveland,Utah wins,0.31,0.434,0.02,0.104,2026-12-20,PENDING,,,Game outcome pending; Kalshi settlement not checked
