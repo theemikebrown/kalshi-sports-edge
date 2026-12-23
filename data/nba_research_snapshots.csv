@@ -531,3 +531,13 @@ snapshot_utc,ticker,matchup,selection,yes_ask,model_probability,assumed_fee,esti
 2026-12-22 20:49:43 UTC,KXNBAGAME-26DEC26DETCHI-CHI,Detroit vs Chicago,Chicago wins,0.42,0.519,0.02,0.079,2026-12-26,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-22 20:49:43 UTC,KXNBAGAME-26DEC23UTANYK-UTA,Utah vs New York,Utah wins,0.29,0.387,0.02,0.077,2026-12-23,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-22 20:49:43 UTC,KXNBAGAME-26DEC23DALSAC-SAC,Dallas vs Sacramento,Sacramento wins,0.32,0.412,0.02,0.072,2026-12-23,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC23CLEWAS-WAS,Cleveland vs Washington,Washington wins,0.26,0.544,0.02,0.264,2026-12-23,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC23SASBKN-BKN,San Antonio vs Brooklyn,Brooklyn wins,0.19,0.45,0.02,0.24,2026-12-23,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC23MINMIL-MIL,Minnesota vs Milwaukee,Milwaukee wins,0.19,0.398,0.02,0.188,2026-12-23,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC23PORBOS-POR,Portland vs Boston,Portland wins,0.21,0.383,0.02,0.153,2026-12-23,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC23HOUPHI-PHI,Houston vs Philadelphia,Philadelphia wins,0.35,0.518,0.02,0.148,2026-12-23,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC27WASCLE-WAS,Washington vs Cleveland,Washington wins,0.29,0.439,0.02,0.129,2026-12-27,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC23DALSAC-SAC,Dallas vs Sacramento,Sacramento wins,0.28,0.403,0.02,0.103,2026-12-23,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC23CHIMIA-CHI,Chicago vs Miami,Chicago wins,0.25,0.372,0.02,0.102,2026-12-23,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC27BKNNYK-BKN,Brooklyn vs New York,Brooklyn wins,0.31,0.432,0.02,0.102,2026-12-27,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-23 20:38:11 UTC,KXNBAGAME-26DEC26DETCHI-CHI,Detroit vs Chicago,Chicago wins,0.4,0.511,0.02,0.091,2026-12-26,PENDING,,,Game outcome pending; Kalshi settlement not checked
