@@ -546,7 +546,7 @@ snapshot_utc,ticker,matchup,selection,yes_ask,model_probability,assumed_fee,esti
 2026-12-24 20:37:12 UTC,KXNBAGAME-26DEC26INDUTA-UTA,Indiana vs Utah,Utah wins,0.37,0.508,0.02,0.118,2026-12-26,LOSS,IND,-0.3900,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-24 20:37:12 UTC,KXNBAGAME-26DEC27ATLSAS-ATL,Atlanta vs San Antonio,Atlanta wins,0.28,0.414,0.02,0.114,2026-12-27,LOSS,SAS,-0.3000,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-24 20:37:12 UTC,KXNBAGAME-26DEC27PHILAC-LAC,Philadelphia vs Los Angeles C,Los Angeles C wins,0.33,0.442,0.02,0.092,2026-12-27,LOSS,PHI,-0.3500,ESPN final score only; NOT verified Kalshi settlement or executable fill
-2026-12-24 20:37:12 UTC,KXNBAGAME-26DEC28CLEBOS-BOS,Cleveland vs Boston,Boston wins,0.55,0.661,0.02,0.091,2026-12-28,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-24 20:37:12 UTC,KXNBAGAME-26DEC28CLEBOS-BOS,Cleveland vs Boston,Boston wins,0.55,0.661,0.02,0.091,2026-12-28,WIN,BOS,0.4300,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-24 20:37:12 UTC,KXNBAGAME-26DEC25DENGSW-GSW,Denver vs Golden State,Golden State wins,0.41,0.514,0.02,0.084,2026-12-25,LOSS,DEN,-0.4300,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-24 20:37:12 UTC,KXNBAGAME-26DEC26MEMLAC-LAC,Memphis vs Los Angeles C,Los Angeles C wins,0.31,0.41,0.02,0.08,2026-12-26,LOSS,MEM,-0.3300,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-24 20:37:12 UTC,KXNBAGAME-26DEC26PORWAS-WAS,Portland vs Washington,Washington wins,0.39,0.48,0.02,0.07,2026-12-26,WIN,WAS,0.5900,ESPN final score only; NOT verified Kalshi settlement or executable fill
@@ -557,7 +557,7 @@ snapshot_utc,ticker,matchup,selection,yes_ask,model_probability,assumed_fee,esti
 2026-12-25 20:31:15 UTC,KXNBAGAME-26DEC26PORWAS-WAS,Portland vs Washington,Washington wins,0.34,0.48,0.02,0.12,2026-12-26,WIN,WAS,0.6400,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-25 20:31:15 UTC,KXNBAGAME-26DEC25DENGSW-GSW,Denver vs Golden State,Golden State wins,0.38,0.514,0.02,0.114,2026-12-25,LOSS,DEN,-0.4000,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-25 20:31:15 UTC,KXNBAGAME-26DEC26MEMLAC-LAC,Memphis vs Los Angeles C,Los Angeles C wins,0.29,0.41,0.02,0.1,2026-12-26,LOSS,MEM,-0.3100,ESPN final score only; NOT verified Kalshi settlement or executable fill
-2026-12-25 20:31:15 UTC,KXNBAGAME-26DEC28CLEBOS-CLE,Cleveland vs Boston,Cleveland wins,0.24,0.339,0.02,0.079,2026-12-28,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-25 20:31:15 UTC,KXNBAGAME-26DEC28CLEBOS-CLE,Cleveland vs Boston,Cleveland wins,0.24,0.339,0.02,0.079,2026-12-28,LOSS,BOS,-0.2600,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-25 20:31:15 UTC,KXNBAGAME-26DEC26DETCHI-CHI,Detroit vs Chicago,Chicago wins,0.44,0.529,0.02,0.069,2026-12-26,LOSS,DET,-0.4600,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-25 20:31:15 UTC,KXNBAGAME-26DEC27ATLSAS-ATL,Atlanta vs San Antonio,Atlanta wins,0.32,0.409,0.02,0.069,2026-12-27,LOSS,SAS,-0.3400,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-25 20:31:15 UTC,KXNBAGAME-26DEC26INDUTA-UTA,Indiana vs Utah,Utah wins,0.42,0.508,0.02,0.068,2026-12-26,LOSS,IND,-0.4400,ESPN final score only; NOT verified Kalshi settlement or executable fill
@@ -576,13 +576,13 @@ snapshot_utc,ticker,matchup,selection,yes_ask,model_probability,assumed_fee,esti
 2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC30BOSCHI-CHI,Boston vs Chicago,Chicago wins,0.24,0.433,0.02,0.173,2026-12-30,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC27WASCLE-WAS,Washington vs Cleveland,Washington wins,0.24,0.429,0.02,0.169,2026-12-27,LOSS,CLE,-0.2600,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC27INDDEN-IND,Indiana vs Denver,Indiana wins,0.22,0.401,0.02,0.161,2026-12-27,LOSS,DEN,-0.2400,ESPN final score only; NOT verified Kalshi settlement or executable fill
-2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC28CLEBOS-CLE,Cleveland vs Boston,Cleveland wins,0.18,0.335,0.02,0.135,2026-12-28,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC28CLEBOS-CLE,Cleveland vs Boston,Cleveland wins,0.18,0.335,0.02,0.135,2026-12-28,LOSS,BOS,-0.2000,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC27CHAMIA-CHA,Charlotte vs Miami,Charlotte wins,0.22,0.372,0.02,0.132,2026-12-27,WIN,CHA,0.7600,ESPN final score only; NOT verified Kalshi settlement or executable fill
-2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC28GSWPHX-GSW,Golden State vs Phoenix,Golden State wins,0.3,0.446,0.02,0.126,2026-12-28,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC28GSWPHX-GSW,Golden State vs Phoenix,Golden State wins,0.3,0.446,0.02,0.126,2026-12-28,LOSS,PHX,-0.3200,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC29PHISAC-SAC,Philadelphia vs Sacramento,Sacramento wins,0.26,0.392,0.02,0.112,2026-12-29,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-27 19:41:08 UTC,KXNBAGAME-26DEC31LACCLE-LAC,Los Angeles C vs Cleveland,Los Angeles C wins,0.25,0.379,0.02,0.109,2026-12-31,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC30BOSCHI-CHI,Boston vs Chicago,Chicago wins,0.21,0.433,0.02,0.203,2026-12-30,PENDING,,,Game outcome pending; Kalshi settlement not checked
-2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC28GSWPHX-GSW,Golden State vs Phoenix,Golden State wins,0.24,0.454,0.02,0.194,2026-12-28,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC28GSWPHX-GSW,Golden State vs Phoenix,Golden State wins,0.24,0.454,0.02,0.194,2026-12-28,LOSS,PHX,-0.2600,ESPN final score only; NOT verified Kalshi settlement or executable fill
 2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC30NYKUTA-UTA,New York vs Utah,Utah wins,0.34,0.511,0.02,0.151,2026-12-30,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC29SASMEM-MEM,San Antonio vs Memphis,Memphis wins,0.34,0.509,0.02,0.149,2026-12-29,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC29MILOKC-MIL,Milwaukee vs Oklahoma City,Milwaukee wins,0.18,0.327,0.02,0.127,2026-12-29,PENDING,,,Game outcome pending; Kalshi settlement not checked
@@ -590,4 +590,9 @@ snapshot_utc,ticker,matchup,selection,yes_ask,model_probability,assumed_fee,esti
 2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC29PHISAC-SAC,Philadelphia vs Sacramento,Sacramento wins,0.24,0.379,0.02,0.119,2026-12-29,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC30HOUGSW-GSW,Houston vs Golden State,Golden State wins,0.35,0.487,0.02,0.117,2026-12-30,PENDING,,,Game outcome pending; Kalshi settlement not checked
 2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC31LACCLE-LAC,Los Angeles C vs Cleveland,Los Angeles C wins,0.25,0.368,0.02,0.098,2026-12-31,PENDING,,,Game outcome pending; Kalshi settlement not checked
-2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC28MINDEN-MIN,Minnesota vs Denver,Minnesota wins,0.32,0.426,0.02,0.086,2026-12-28,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-29 00:09:58 UTC,KXNBAGAME-26DEC28MINDEN-MIN,Minnesota vs Denver,Minnesota wins,0.32,0.426,0.02,0.086,2026-12-28,WIN,MIN,0.6600,ESPN final score only; NOT verified Kalshi settlement or executable fill
+2026-12-29 21:48:50 UTC,KXNBAGAME-27JAN01SASWAS-WAS,San Antonio vs Washington,Washington wins,0.22,0.406,0.02,0.166,2027-01-01,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-29 21:48:50 UTC,KXNBAGAME-26DEC29BKNPOR-BKN,Brooklyn vs Portland,Brooklyn wins,0.24,0.409,0.02,0.149,2026-12-29,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-29 21:48:50 UTC,KXNBAGAME-26DEC30WASTOR-WAS,Washington vs Toronto,Washington wins,0.28,0.437,0.02,0.137,2026-12-30,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-29 21:48:50 UTC,KXNBAGAME-27JAN01PHIMIL-MIL,Philadelphia vs Milwaukee,Milwaukee wins,0.24,0.394,0.02,0.134,2027-01-01,PENDING,,,Game outcome pending; Kalshi settlement not checked
+2026-12-29 21:48:50 UTC,KXNBAGAME-27JAN02LALCHI-CHI,Los Angeles L vs Chicago,Chicago wins,0.33,0.462,0.02,0.112,2027-01-02,PENDING,,,Game outcome pending; Kalshi settlement not checked
